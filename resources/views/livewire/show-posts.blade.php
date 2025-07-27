@@ -1,5 +1,5 @@
 <div>
-    
+
     <h2>Posts:</h2>
     <table>
         <thead>

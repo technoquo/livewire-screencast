@@ -9,5 +9,17 @@ class Post extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['title', 'content'];
+    protected $fillable = ['title', 'content', 'is_archived'];
+
+   public function archive()
+    {
+        $this->is_archived = true;
+        $this->save();
+    }
+
+    public function unarchive()
+    {
+        $this->is_archived = false;
+        $this->save();
+    }
 }

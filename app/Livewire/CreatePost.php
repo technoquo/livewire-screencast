@@ -9,7 +9,7 @@ use Livewire\Component;
 
 class CreatePost extends Component
 {
-    #[Rule('required|min:3')]
+   
     public $title = '';
 
     #[Rule('required|min:5')]

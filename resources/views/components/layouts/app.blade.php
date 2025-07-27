@@ -11,6 +11,7 @@
             <ul>
                 <li><a href="/" @class(['current' => request()->is('/')])>Todos</a></li>
                 <li><a href="/counter" @class(['current' => request()->is('counter')])>Counter</a></li>
+                <li><a href="/show-posts" @class(['current' => request()->is('show-posts')])>Posts</a></li>
             </ul>
        </nav>
         {{ $slot }}

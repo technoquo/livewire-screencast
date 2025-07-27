@@ -6,6 +6,6 @@
     <title>Livewire Basics</title>
 </head>
 <body>
-  <livewire:hello-world />
+  <livewire:todos />
 </body>
 </html>

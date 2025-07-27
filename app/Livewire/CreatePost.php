@@ -36,7 +36,7 @@ class CreatePost extends Component
             'content' => $this->content,
         ]);
 
-        $this->redirect('/show-posts');
+        $this->redirect('/show-posts', navigate: true);
 
     }
     public function render()

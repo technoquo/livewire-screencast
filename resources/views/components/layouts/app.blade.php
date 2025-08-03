@@ -1,20 +1,17 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="{{ asset('app.css') }}">
-        <title>{{ $title ?? 'Page Title' }}</title>
-    </head>
-    <body>
-       <nav>
-            <ul>
-                <li><a wire:navigate href="/" @class(['current' => request()->is('/')])>Todos</a></li>
-                <li><a wire:navigate href="/counter" @class(['current' => request()->is('counter')])>Counter</a></li>
-                <li><a wire:navigate href="/show-posts" @class(['current' => request()->is('show-posts')])>Posts</a></li>
-                <li><a wire:navigate href="/create-post" @class(['current' => request()->is('create-post')])>Create</a></li>
-            </ul>
-       </nav>
-        {{ $slot }}
-    </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Basics</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/@alpinejs/ui@3.13.2-beta.0/dist/cdn.min.js"></script>
+    <link href="https://unpkg.com/@tailwindcss/forms@0.2.1/dist/forms.min.css" rel="stylesheet">
+</head>
+<body>
+<main class="flex justify-center items-start py-16 bg-slate-100 min-h-screen text-slate-800">
+    {{ $slot }}
+</main>
+</body>
 </html>

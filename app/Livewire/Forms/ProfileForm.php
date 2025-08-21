@@ -2,6 +2,7 @@
 
 namespace App\Livewire\Forms;
 
+use App\Enums\Country;
 use App\Models\User;
 use Illuminate\Validation\Rule;
 use Livewire\Attributes\Validate;
@@ -17,7 +18,7 @@ class ProfileForm extends Form
     public $receive_emails = false;
     public $receive_updates = false;
     public $receive_offers = false;
-    public $country = '';
+    public Country $country;
 
     public function rules()
     {

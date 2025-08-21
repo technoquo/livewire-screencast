@@ -44,16 +44,9 @@
                 aria-description="{{ $message }}"
                 @enderror
             >
-                <option value="" selected disabled>Select a country...</option>
-                <option>Costa Rica</option>
-                <option>United States</option>
-                <option>United Kingdom</option>
-                <option>Germany</option>
-                <option>France</option>
-                <option>Spain</option>
-                <option>Italy</option>
-                <option>Japan</option>
-                <option>China</option>
+               @foreach(App\Enums\Country::cases() as $country)
+                    <option value="{{ $country->value }}">{{ $country->label() }}</option>
+                @endforeach
             </select>
 
             @error('form.country')

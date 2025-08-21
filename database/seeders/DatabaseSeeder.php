@@ -19,5 +19,17 @@ class DatabaseSeeder extends Seeder
             'name' => 'Test User',
             'email' => 'test@example.com',
         ]);
+
+        // Uncomment the line below to seed posts
+         \App\Models\Post::factory(10)->create();
+
+        // Uncomment the line below to seed users
+        // \App\Models\User::factory(10)->create();
+
+        // Uncomment the line below to seed todos
+        // \App\Models\Todo::factory(10)->create();
+
+        // Uncomment the line below to seed comments
+        // \App\Models\Comment::factory(10)->create();
     }
 }

@@ -17,6 +17,12 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+            $table->string('username')->unique(); // 👈 aquí
+            $table->text('bio')->nullable(); // 👈 aquí
+            $table->boolean('receive_emails')->default(false); // 👈 aquí
+            $table->boolean('receive_updates')->default(false);
+            $table->boolean('receive_offers')->default(false);
+            $table->string('country')->nullable();
             $table->rememberToken();
             $table->timestamps();
         });

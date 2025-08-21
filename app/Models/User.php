@@ -23,6 +23,12 @@ class User extends Authenticatable
         'password',
     ];
 
+    protected $casts = [
+        'receive_emails' => 'boolean',
+        'receive_updates' => 'boolean',
+        'receive_offers' => 'boolean',
+        'country' => 'string',
+    ];
     /**
      * The attributes that should be hidden for serialization.
      *
